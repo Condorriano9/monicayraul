@@ -71,6 +71,8 @@ footer{text-align:center;padding:2.5rem 1.25rem 3rem;color:var(--muted);font-siz
 .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0ms)}
 .js .reveal.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+.portada2{display:block;width:auto;height:auto;max-width:min(100%,40rem);max-height:80svh;margin:0 auto 2rem;border-radius:1rem;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.portada2[hidden]{display:none}
 /* Subpáginas */
 .sub{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 0}
 .sub .volver{display:inline-block;text-decoration:none;font-weight:500;margin-bottom:1.25rem;border-bottom:2px solid var(--line);padding:.2rem 0}

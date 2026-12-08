@@ -12,6 +12,7 @@
 </head>
 <body>
 <header class="hero">
+  <img class="portada2" id="portada2" alt="Mónica y Raúl" hidden>
   <div class="marco" id="marco">
   <img class="portada" id="portada" width="828" height="1472" alt="Mónica y Raúl. Save the date: 16 de octubre de 2027" hidden>
   <div class="arco">
@@ -85,6 +86,7 @@
 var FECHA = "2027-10-16T00:00:00";
 var FORM_URL = "";     // enlace del Google Forms
 var FOTO_MODO = "tarjeta"; // "tarjeta": la imagen completa sobre los nombres; "fondo": foto de fondo detrás de los nombres
+var FOTO2 = "foto2.jpg"; // foto de portada, encima de todo; si no existe, no se muestra
 var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el arco solo
 (function(){
   if (FECHA) {
@@ -125,6 +127,14 @@ var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el
       }
     };
     im.src = FOTO;
+  }
+  if (FOTO2) {
+    var im2 = new Image();
+    im2.onload = function(){
+      var q = document.getElementById("portada2");
+      q.src = FOTO2; q.hidden = false;
+    };
+    im2.src = FOTO2;
   }
   if (FORM_URL) {
     var b = document.getElementById("btnForm");
