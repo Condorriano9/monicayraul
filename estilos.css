@@ -20,13 +20,9 @@ a{color:var(--azul)}
 .portada[hidden]{display:none}
 .hero.tarjeta .marco{overflow:hidden;isolation:isolate;margin-inline:calc(-1 * (var(--cw) + 1.25rem));margin-bottom:1.75rem}
 .hero.tarjeta:not(.cover2) .marco{margin-top:-3rem}
-.hero.tarjeta .marco::before,.bleed2::before{content:"";position:absolute;inset:-30px;z-index:-1;background:var(--bg-foto) center/cover no-repeat;filter:blur(22px)}
+.velo{position:absolute;inset:-90px;z-index:-1;background-position:center;background-size:cover;background-repeat:no-repeat;filter:blur(22px)}
 .hero.tarjeta .portada{max-width:28rem;margin:0 auto}
-.hero.tarjeta .arco{position:absolute;left:0;right:0;bottom:5%;width:auto;margin:0}
-.hero.tarjeta .arco svg{display:none}
-.hero.tarjeta .arco .texto{position:static;width:max-content;max-width:88%;margin:0 auto;padding:.7rem 1.1rem;background:rgba(255,255,255,.94);box-shadow:0 6px 18px rgba(0,0,0,.28)}
-.hero.tarjeta h1{font-size:clamp(1.8rem,8.5vw,2.5rem);color:#1D4E89;white-space:nowrap}
-.hero.tarjeta .y{display:inline;margin:0 .3em;color:#C8305A}
+.hero.tarjeta .arco{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero.foto{background-size:cover;background-position:center;min-height:min(88svh,46rem);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:3rem;color:#fff}
 .hero.foto .arco{width:auto}
 .hero.foto .arco svg{display:none}

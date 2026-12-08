@@ -7,8 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css">
-<script src="efectos.js"></script>
+<link rel="stylesheet" href="estilos.css?v=3">
+<script src="efectos.js?v=3"></script>
 </head>
 <body>
 <header class="hero">
@@ -89,6 +89,12 @@ var FOTO_MODO = "tarjeta"; // "tarjeta": la imagen completa sobre los nombres; "
 var FOTO2 = "foto2.jpg"; // foto de portada, encima de todo; si no existe, no se muestra
 var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el arco solo
 (function(){
+  function velo(el, src){
+    var v = document.createElement("span");
+    v.className = "velo"; v.setAttribute("aria-hidden", "true");
+    v.style.backgroundImage = "url('" + src + "')";
+    el.insertBefore(v, el.firstChild);
+  }
   if (FECHA) {
     var d = new Date(FECHA);
     if (!isNaN(d)) {
@@ -123,7 +129,7 @@ var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el
       } else {
         var p = document.getElementById("portada");
         p.src = FOTO; p.hidden = false;
-        document.getElementById("marco").style.setProperty("--bg-foto", "url('" + FOTO + "')");
+        velo(document.getElementById("marco"), FOTO);
         h.classList.add("tarjeta");
       }
     };
@@ -134,7 +140,7 @@ var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el
     im2.onload = function(){
       var b2 = document.getElementById("b2");
       document.getElementById("portada2").src = FOTO2;
-      b2.style.setProperty("--bg-foto", "url('" + FOTO2 + "')");
+      velo(b2, FOTO2);
       b2.hidden = false;
       document.querySelector(".hero").classList.add("cover2");
     };
