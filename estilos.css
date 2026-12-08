@@ -16,9 +16,12 @@ a{color:var(--azul)}
 .arco h1{font-size:clamp(2.1rem,9vw,3rem);color:var(--azul)}
 .arco .y{display:block;font:400 1.05rem Figtree,sans-serif;color:var(--geranio);margin:.35rem 0}
 .marco{position:relative}
-.portada{display:block;width:100%;height:auto;border-radius:1rem;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.portada{display:block;width:100%;height:auto}
 .portada[hidden]{display:none}
-.hero.tarjeta .marco{width:min(100%,24rem);margin:0 auto 1.75rem}
+.hero.tarjeta .marco{overflow:hidden;isolation:isolate;margin-inline:calc(-1 * (var(--cw) + 1.25rem));margin-bottom:1.75rem}
+.hero.tarjeta:not(.cover2) .marco{margin-top:-3rem}
+.hero.tarjeta .marco::before,.bleed2::before{content:"";position:absolute;inset:-30px;z-index:-1;background:var(--bg-foto) center/cover no-repeat;filter:blur(22px)}
+.hero.tarjeta .portada{max-width:28rem;margin:0 auto}
 .hero.tarjeta .arco{position:absolute;left:0;right:0;bottom:5%;width:auto;margin:0}
 .hero.tarjeta .arco svg{display:none}
 .hero.tarjeta .arco .texto{position:static;width:max-content;max-width:88%;margin:0 auto;padding:.7rem 1.1rem;background:rgba(255,255,255,.94);box-shadow:0 6px 18px rgba(0,0,0,.28)}
@@ -71,8 +74,10 @@ footer{text-align:center;padding:2.5rem 1.25rem 3rem;color:var(--muted);font-siz
 .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0ms)}
 .js .reveal.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
-.portada2{display:block;width:auto;height:auto;max-width:min(100%,40rem);max-height:80svh;margin:0 auto 2rem;border-radius:1rem;box-shadow:0 10px 30px rgba(0,0,0,.2)}
-.portada2[hidden]{display:none}
+.bleed2{position:relative;overflow:hidden;isolation:isolate;margin:-3rem calc(-1 * (var(--cw) + 1.25rem)) 0}
+.bleed2[hidden]{display:none}
+.portada2{display:block;width:auto;height:auto;max-width:min(100%,40rem);max-height:80svh;margin:0 auto}
+@media (min-width:640px){.hero.tarjeta .portada,.portada2{box-shadow:0 8px 28px rgba(0,0,0,.25)}}
 /* Subpáginas */
 .sub{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 0}
 .sub .volver{display:inline-block;text-decoration:none;font-weight:500;margin-bottom:1.25rem;border-bottom:2px solid var(--line);padding:.2rem 0}

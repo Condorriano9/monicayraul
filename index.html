@@ -12,7 +12,7 @@
 </head>
 <body>
 <header class="hero">
-  <img class="portada2" id="portada2" alt="Mónica y Raúl" hidden>
+  <div class="bleed2" id="b2" hidden><img class="portada2" id="portada2" alt="Mónica y Raúl"></div>
   <div class="marco" id="marco">
   <img class="portada" id="portada" width="828" height="1472" alt="Mónica y Raúl. Save the date: 16 de octubre de 2027" hidden>
   <div class="arco">
@@ -123,6 +123,7 @@ var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el
       } else {
         var p = document.getElementById("portada");
         p.src = FOTO; p.hidden = false;
+        document.getElementById("marco").style.setProperty("--bg-foto", "url('" + FOTO + "')");
         h.classList.add("tarjeta");
       }
     };
@@ -131,8 +132,11 @@ var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el
   if (FOTO2) {
     var im2 = new Image();
     im2.onload = function(){
-      var q = document.getElementById("portada2");
-      q.src = FOTO2; q.hidden = false;
+      var b2 = document.getElementById("b2");
+      document.getElementById("portada2").src = FOTO2;
+      b2.style.setProperty("--bg-foto", "url('" + FOTO2 + "')");
+      b2.hidden = false;
+      document.querySelector(".hero").classList.add("cover2");
     };
     im2.src = FOTO2;
   }

@@ -7,7 +7,7 @@
   root.classList.add("js");
   d.addEventListener("DOMContentLoaded", function () {
     var els = d.querySelectorAll(
-      ".hero > *, nav, .sub > *, .in > *:not(dl):not(ol), .in dl > *, .in ol > li, footer"
+      ".hero > *:not(.bleed2):not(.marco), nav, .sub > *, .in > *:not(dl):not(ol), .in dl > *, .in ol > li, footer"
     );
     var io = new IntersectionObserver(function (entries) {
       var n = 0;
