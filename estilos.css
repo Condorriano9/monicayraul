@@ -5,7 +5,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px);background-color:var(--bg);
 background-image:var(--cen),var(--cen),repeating-linear-gradient(90deg,rgba(110,90,60,.07) 0 1px,transparent 1px 15px);
 background-repeat:repeat-y,repeat-y,repeat;background-position:left top,right top,0 0;background-size:var(--cw) auto,var(--cw) auto,auto}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;padding:0 calc(var(--cw) + .2rem);color:var(--ink);font:400 1.0625rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;padding:0 var(--cw);color:var(--ink);font:400 1.0625rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
 h1,h2{font-family:"Young Serif",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1;margin:0}
 a{color:var(--azul)}
 :focus-visible{outline:3px solid var(--geranio);outline-offset:3px;border-radius:4px}
@@ -61,6 +61,16 @@ ol.prog b{display:block}
 .btn{display:inline-block;background:var(--azul);color:var(--onazul);padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:0;font-size:1.05rem}
 .btn[aria-disabled="true"]{background:var(--line);color:var(--muted);pointer-events:none}
 footer{text-align:center;padding:2.5rem 1.25rem 3rem;color:var(--muted);font-size:.95rem}
+/* Fondo propio para cada sección del index */
+#donde{background:#F8F2E6}
+#programa{background:#E8DBC2}
+#llegar{background:#EBD6C4}
+#detalles{background:#E3E1CB}
+#asistencia{background:#4B3A2E;--ink:#F6EEDF;--muted:#DCCDB5;--azul:#F1D49A;--line:#6B5846;--onazul:#2A2320;color:var(--ink)}
+/* Aparición suave al hacer scroll (efectos.js) */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0ms)}
+.js .reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
 /* Subpáginas */
 .sub{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 0}
 .sub .volver{display:inline-block;text-decoration:none;font-weight:500;margin-bottom:1.25rem;border-bottom:2px solid var(--line);padding:.2rem 0}
