@@ -6,48 +6,63 @@
 <title>Mónica y Raúl · Nuestra boda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css?v=6">
-<script src="efectos.js?v=4"></script>
+<link href="https://fonts.googleapis.com/css2?family=Birthstone&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css?v=7">
+<script src="efectos.js?v=5"></script>
 </head>
 <body>
+<button class="menu-btn" id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<nav class="menu" id="menu" aria-label="Secciones" hidden>
+  <a href="#donde">Cuándo y dónde</a>
+  <a href="#programa">Programa</a>
+  <a href="#llegar">Llegar y dormir</a>
+  <a href="#detalles">Detalles</a>
+  <a href="#asistencia">Confirmar asistencia</a>
+</nav>
+
 <header class="hero">
   <div class="bleed2" id="b2" hidden><img class="portada2" id="portada2" alt="Mónica y Raúl"></div>
   <div class="marco" id="marco">
   <img class="portada" id="portada" width="828" height="1472" alt="Mónica y Raúl. Save the date: 16 de octubre de 2027" hidden>
   <div class="arco">
     <svg viewBox="0 0 300 400" role="img" aria-label="Arco de herradura">
-      <path d="M26 400V215A132 132 0 1 1 274 215V400" fill="none" stroke="var(--azul)" stroke-width="16"/>
-      <path d="M26 400V215A132 132 0 1 1 274 215V400" fill="none" stroke="var(--bg)" stroke-width="16" stroke-dasharray="17 17"/>
-      <path d="M52 400V218A106 106 0 1 1 248 218V400" fill="none" stroke="var(--geranio)" stroke-width="2"/>
+      <path d="M26 400V215A132 132 0 1 1 274 215V400" fill="none" stroke="#000" stroke-width="16"/>
+      <path d="M26 400V215A132 132 0 1 1 274 215V400" fill="none" stroke="#FDF9EE" stroke-width="16" stroke-dasharray="17 17"/>
+      <path d="M52 400V218A106 106 0 1 1 248 218V400" fill="none" stroke="#C8322B" stroke-width="2"/>
     </svg>
     <div class="texto"><h1>Mónica<span class="y">y</span>Raúl</h1></div>
   </div>
   </div>
-  <p class="fecha" id="fecha">Fecha por confirmar</p>
-  <p class="lugar">Palacio de Portocarrero · Palma del Río, Córdoba</p>
+</header>
+
+<section id="cuenta-bloque">
+  <h2>Cada vez queda menos</h2>
   <ul class="cuenta" id="cuenta" role="timer" aria-label="Cuenta atrás hasta la boda" hidden><li><b>0</b><span>días</span></li><li><b>00</b><span>horas</span></li><li><b>00</b><span>min</span></li><li><b>00</b><span>seg</span></li></ul>
   <p class="hoy" id="hoy" hidden>¡Hoy es el gran día!</p>
-</header>
-<nav aria-label="Secciones">
-  <a href="#donde">Cuándo y dónde</a><a href="#programa">Programa</a><a href="alojamiento.html">Llegar y dormir</a><a href="#detalles">Detalles</a><a href="#asistencia">Confirmar asistencia</a>
-</nav>
+</section>
 
 <main>
 <section id="donde"><div class="in">
   <h2>Cuándo y dónde</h2>
-  <p>La boda será en el Palacio de Portocarrero, en Palma del Río (Córdoba), y queremos celebrarla con vosotros.</p>
-  <dl>
-    <dt>Fecha</dt><dd id="fecha2">Por confirmar</dd>
-    <dt>Lugar</dt><dd>Palacio de Portocarrero, Palma del Río (Córdoba) · <a href="https://www.google.com/maps/search/?api=1&amp;query=Palacio+de+Portocarrero+Palma+del+R%C3%ADo" target="_blank" rel="noopener">Ver en el mapa</a></dd>
-    <dt>Horarios</dt><dd>La ceremonia será en la <a href="https://www.google.com/maps/search/?api=1&amp;query=Parroquia+de+Nuestra+Se%C3%B1ora+de+la+Asunci%C3%B3n+Palma+del+R%C3%ADo" target="_blank" rel="noopener">Parroquia de Nuestra Señora de la Asunción</a> a las 13:30, y la celebración dará comienzo a las 14:30.
-      No os preocupéis, el Palacio está a tan solo 70 m de la Parroquia.</dd>
-  </dl>
+  <p class="intro">Nuestra boda tendrá lugar el próximo 16 de octubre de 2027 en Palma del Río (Córdoba) y nos encantaría celebrarlo con vosotros.</p>
+  <div class="fila">
+    <img class="mini" src="iglesia.jpg" width="480" height="600" loading="lazy" alt="Torre de la Parroquia Nuestra Señora de la Asunción, en Palma del Río">
+    <div class="txt">
+      <p>La ceremonia dará inicio a las 13:30 en la Parroquia Nuestra Señora de la Asunción</p>
+      <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Parroquia+de+Nuestra+Se%C3%B1ora+de+la+Asunci%C3%B3n+Palma+del+R%C3%ADo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#C8322B" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Ver en el mapa</a>
+    </div>
+  </div>
+  <div class="fila inv">
+    <div class="txt">
+      <p>La celebración comenzará a las 14:30 en el Palacio de Portocarrero</p>
+      <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Palacio+de+Portocarrero+Palma+del+R%C3%ADo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#C8322B" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Ver en el mapa</a>
+    </div>
+    <img class="mini" src="palacio.jpg" width="480" height="600" loading="lazy" alt="Fachada del Palacio de Portocarrero">
+  </div>
 </div></section>
 
-<section id="programa">
-  <div class="in"><h2>Programa del día</h2></div>
-  <div class="bleed3"><span class="velo" aria-hidden="true" style="background-image:url('planning.jpg')"></span><img class="planning" src="planning.jpg" width="942" height="1280" loading="lazy" alt="Programa del día: 12:15 salida del autobús hacia la ceremonia; 13:30 ceremonia en la Iglesia Nuestra Señora de la Asunción; 14:30 celebración en el Palacio de Portocarrero; 15:00 cóctel; 17:00 comida; 18:30 barra libre y fiesta; 23:30 vuelta en autobús."></div>
+<section id="programa" aria-label="Programa del día">
+  <div class="bleed3"><span class="velo" aria-hidden="true" style="background-image:url('planning.jpg')"></span><img class="planning" src="planning.jpg" width="1024" height="1536" loading="lazy" alt="Programa del día: 12:15 salida del autobús hacia la ceremonia; 13:30 ceremonia en la Iglesia Nuestra Señora de la Asunción; 14:30 celebración en el Palacio de Portocarrero; 15:00 cóctel; 17:00 comida; 18:30 barra libre y fiesta; 23:30 vuelta en autobús."></div>
 </section>
 
 <section id="llegar"><div class="in">
@@ -76,12 +91,11 @@
 <footer>Mónica y Raúl · Palma del Río, Córdoba</footer>
 
 <script>
-// Editar estos dos valores cuando estén definidos:
+// Editar estos valores cuando estén definidos:
 var FECHA = "2027-10-16T00:00:00";
 var FORM_URL = "";     // enlace del Google Forms
-var FOTO_MODO = "tarjeta"; // "tarjeta": la imagen completa sobre los nombres; "fondo": foto de fondo detrás de los nombres
 var FOTO2 = "foto2.jpg"; // foto de portada, encima de todo; si no existe, no se muestra
-var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el arco solo
+var FOTO = "foto.jpg";   // segunda imagen de la portada; si no existe, se ve el arco solo
 (function(){
   function velo(el, src){
     var v = document.createElement("span");
@@ -92,10 +106,6 @@ var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el
   if (FECHA) {
     var d = new Date(FECHA);
     if (!isNaN(d)) {
-      var txt = new Intl.DateTimeFormat("es-ES", {dateStyle:"full"}).format(d);
-      txt = txt.charAt(0).toUpperCase() + txt.slice(1);
-      document.getElementById("fecha").textContent = txt;
-      document.getElementById("fecha2").textContent = txt;
       var c = document.getElementById("cuenta"), hoy = document.getElementById("hoy");
       var v = c.querySelectorAll("b");
       var pad = function(n){ return n < 10 ? "0" + n : "" + n; };
@@ -116,16 +126,10 @@ var FOTO = "foto.jpg"; // foto subida junto a index.html; si no existe, se ve el
   if (FOTO) {
     var im = new Image();
     im.onload = function(){
-      var h = document.querySelector(".hero");
-      if (FOTO_MODO === "fondo") {
-        h.style.backgroundImage = "linear-gradient(rgba(10,20,35,.3),rgba(10,20,35,.68)), url('" + FOTO + "')";
-        h.classList.add("foto");
-      } else {
-        var p = document.getElementById("portada");
-        p.src = FOTO; p.hidden = false;
-        velo(document.getElementById("marco"), FOTO);
-        h.classList.add("tarjeta");
-      }
+      var p = document.getElementById("portada");
+      p.src = FOTO; p.hidden = false;
+      velo(document.getElementById("marco"), FOTO);
+      document.querySelector(".hero").classList.add("tarjeta");
     };
     im.src = FOTO;
   }

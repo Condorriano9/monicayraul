@@ -1,13 +1,29 @@
-/* Efecto de aparición suave (fundido) al hacer scroll. Si el navegador no lo soporta
-   o la persona tiene activada la opción de "reducir movimiento", todo se ve normal. */
+/* Menú de tres líneas y aparición suave (fundido) al hacer scroll.
+   Si el navegador no soporta el efecto o hay "reducir movimiento", todo se ve normal. */
 (function () {
   var d = document, root = d.documentElement;
+
+  d.addEventListener("DOMContentLoaded", function () {
+    var b = d.getElementById("menu-btn"), m = d.getElementById("menu");
+    if (!b || !m) return;
+    function cerrar() { m.hidden = true; b.setAttribute("aria-expanded", "false"); b.setAttribute("aria-label", "Abrir menú"); }
+    b.addEventListener("click", function () {
+      var abrir = m.hidden;
+      m.hidden = !abrir;
+      b.setAttribute("aria-expanded", abrir ? "true" : "false");
+      b.setAttribute("aria-label", abrir ? "Cerrar menú" : "Abrir menú");
+    });
+    m.addEventListener("click", function (e) { if (e.target.closest("a")) cerrar(); });
+    d.addEventListener("click", function (e) { if (!m.hidden && !m.contains(e.target) && !b.contains(e.target)) cerrar(); });
+    d.addEventListener("keydown", function (e) { if (e.key === "Escape") cerrar(); });
+  });
+
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!("IntersectionObserver" in window) || reduce) return;
   root.classList.add("js");
   d.addEventListener("DOMContentLoaded", function () {
     var els = d.querySelectorAll(
-      ".hero > *:not(.bleed2):not(.marco), nav, .sub > *, .in > *:not(dl):not(ol), .in dl > *, .in ol > li, footer"
+      "#cuenta-bloque > *, .in > *:not(dl), .in dl > *, .fila > *, .sub > *, footer"
     );
     var io = new IntersectionObserver(function (entries) {
       var n = 0;
