@@ -60,7 +60,10 @@ footer{text-align:center;padding:2.5rem 1.25rem 3rem;font-size:1.32rem}
 
 /* ===== Cuándo y dónde ===== */
 #donde .in{text-align:center}
-.intro{font:italic 100 1.36rem/1.45 "Roboto",Arial,sans-serif;max-width:30rem;margin:0 auto}
+.intro{font:400 12pt/1.6 "Merriweather",Georgia,"Times New Roman",serif;max-width:30rem;margin:0 auto}
+.mw{font:400 12pt/1.6 "Merriweather",Georgia,"Times New Roman",serif}
+.btn.mw{font:400 12pt/1.5 "Merriweather",Georgia,"Times New Roman",serif;padding:.3rem 1.3rem}
+dt.b{-webkit-text-stroke:.025em currentColor}
 .fila{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:1.4rem;align-items:center;max-width:34rem;margin:2rem auto 0}
 .fila.inv{grid-template-columns:minmax(0,1fr) minmax(0,9.5rem)}
 .fila p{margin:0}

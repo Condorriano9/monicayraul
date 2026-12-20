@@ -6,8 +6,8 @@
 <title>Mónica y Raúl · Nuestra boda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Roboto:ital,wght@1,100&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilos.css?v=10">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Roboto:ital,wght@1,100&family=Merriweather&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css?v=11">
 <script src="efectos.js?v=5"></script>
 </head>
 <body>
@@ -67,24 +67,23 @@
 
 <section id="llegar"><div class="in">
   <h2>Alojamiento y estancia</h2>
-  <p>Todo lo que necesitáis saber sobre dónde dormir, dónde comer, peluquería y qué hacer, tanto en Córdoba como en Palma del Río</p>
-  <p class="botones"><a class="btn" href="cordoba.html">Información Córdoba</a> <a class="btn" href="palma-del-rio.html">Información Palma del Río</a></p>
+  <p class="mw">Todo lo que necesitáis saber sobre dónde dormir, dónde comer, peluquería y qué hacer, tanto en Córdoba como en Palma del Río</p>
+  <p class="botones"><a class="btn mw" href="cordoba.html">Información Córdoba</a> <a class="btn mw" href="palma-del-rio.html">Información Palma del Río</a></p>
 </div></section>
 
 <section id="detalles"><div class="in">
   <h2>Detalles</h2>
   <dl>
-    <dt>Vestimenta</dt><dd>Etiqueta. En octubre en Córdoba puede hacer calor de día y refrescar un poco por la noche: llevad una chaqueta ligera y calzado cómodo.</dd>
-    <dt>Regalo</dt><dd>Vuestra compañía en este día tan especial es el mejor regalo. Si os apetece tener algún detalle con nosotros y contribuir a esta nueva etapa, os dejamos información a continuación. ¡Muchísimas gracias! <a href="regalos.html">Más información sobre el regalo</a></dd>
-    
-    <dt>Dudas</dt><dd> Si tenéis cualquier duda o consulta, podéis escribir o llamar a los siguientes números de contacto: Mónica (656 19 89 34) y Raúl (687 13 83 41).</dd>
+    <dt class="b">Vestimenta</dt><dd class="mw">Etiqueta. En octubre en Córdoba puede hacer calor de día y refrescar un poco por la noche: llevad una chaqueta ligera y calzado cómodo.</dd>
+    <dt class="b">Regalo</dt><dd class="mw">Vuestra compañía en este día tan especial es el mejor regalo. Si os apetece tener algún detalle con nosotros y contribuir a esta nueva etapa, os dejamos información en el siguiente enlace. ¡Muchísimas gracias! <a href="regalos.html">Más información sobre el regalo</a></dd>
+    <dt class="b">Dudas</dt><dd class="mw">Si tenéis cualquier duda o consulta, podéis escribir o llamar a los siguientes números de contacto: Mónica (<a href="tel:+34656198934">656 19 89 34</a>) y Raúl (<a href="tel:+34687138341">687 13 83 41</a>).</dd>
   </dl>
 </div></section>
 
 <section id="asistencia"><div class="in">
   <h2>Confirmar asistencia</h2>
-  <p>Rellenad el formulario con vuestro nombre, cuántos vendréis, alergias y si necesitáis transporte. Nos ayuda mucho a organizarlo todo.</p>
-  <p><a class="btn" id="btnForm" href="#asistencia" aria-disabled="true">El formulario estará disponible pronto</a></p>
+  <p class="mw">Rellenad el formulario con vuestro nombre, cuántos vendréis, alergias y si necesitáis transporte. Nos ayuda mucho a organizarlo todo.</p>
+  <p><a class="btn" id="btnForm" href="https://forms.gle/p7Mxtoj8o5XV4wvL9" target="_blank" rel="noopener">Confirmar asistencia</a></p>
 </div></section>
 </main>
 
@@ -93,7 +92,7 @@
 <script>
 // Editar estos valores cuando estén definidos:
 var FECHA = "2027-10-16T00:00:00";
-var FORM_URL = "";     // enlace del Google Forms
+var FORM_URL = "https://forms.gle/p7Mxtoj8o5XV4wvL9";     // enlace del Google Forms
 var FOTO2 = "foto2.jpg"; // foto de portada, encima de todo; si no existe, no se muestra
 var FOTO = "foto.jpg";   // segunda imagen de la portada; si no existe, se ve el arco solo
 (function(){
