@@ -46,10 +46,10 @@ footer{text-align:center;padding:2.5rem 1.25rem 3rem;font-size:1.32rem}
 /* ===== Cuenta atrás (sobre el fondo de rayas) ===== */
 #cuenta-bloque{padding:2.25rem 1.25rem 2.5rem;text-align:center}
 #cuenta-bloque h2{font-size:clamp(1.85rem,7.92vw,2.9rem);white-space:nowrap;-webkit-text-stroke:0}
-.cuenta{display:flex;justify-content:center;gap:1.3rem;margin:.4rem 0 0;padding:0;list-style:none}
+.cuenta{display:flex;justify-content:center;gap:1.3rem;margin:1.8rem 0 0;padding:0;list-style:none}
 .cuenta[hidden],.hoy[hidden]{display:none}
 .cuenta li{min-width:3.6rem;text-align:center;line-height:1}
-.cuenta b{display:block;font:400 2.7rem/1 "Parisienne","Brush Script MT",cursive;-webkit-text-stroke:.02em currentColor}
+.cuenta b{display:block;font:italic 100 2.7rem/1 "Roboto",Arial,sans-serif;font-variant-numeric:tabular-nums}
 .cuenta span{font-size:1.23rem}
 .hoy{margin:.5rem 0 0;font-size:2.64rem}
 
@@ -60,10 +60,11 @@ footer{text-align:center;padding:2.5rem 1.25rem 3rem;font-size:1.32rem}
 
 /* ===== Cuándo y dónde ===== */
 #donde .in{text-align:center}
-.intro{font-size:1.58rem;line-height:1.2;max-width:30rem;margin:0 auto}
+.intro{font:italic 100 1.36rem/1.45 "Roboto",Arial,sans-serif;max-width:30rem;margin:0 auto}
 .fila{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:1.4rem;align-items:center;max-width:34rem;margin:2rem auto 0}
 .fila.inv{grid-template-columns:minmax(0,1fr) minmax(0,9.5rem)}
 .fila p{margin:0}
+.botones{display:flex;flex-wrap:wrap;gap:.8rem;margin:0}
 .mini{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .mapa{display:inline-flex;align-items:center;gap:.3rem;margin-top:.6rem;padding:0 .9rem 0 .55rem;border:1.5px solid currentColor;border-radius:999px;text-decoration:none;font-size:1.28rem;line-height:1.35}
 .mapa svg{width:1.15rem;height:1.15rem;flex:none}
